@@ -13,7 +13,7 @@ Creator of **Roo7 Liquid Player** — *روح* means "soul".
 | Project | Platform | What it is | Link |
 | --- | --- | --- | --- |
 | **Roo7 Liquid Player** | Windows | 100% offline music player with a liquid-glass UI, embedded artwork, playlists, EQ and crossfade | [Download installer](https://github.com/EL-ZOOZ-XR1/roo7-liquid-player-releases/releases/tag/v1.0.0) |
-| **Roo7 Liquid Player** | Android | Mobile edition with native `MediaPlayer` playback, MediaSession controls and a custom CSS 3D coverflow | Distributed directly · source private |
+| **Roo7 Liquid Player** | Android | Mobile edition with native `MediaPlayer` playback, MediaSession controls and a custom CSS 3D coverflow | [Source](https://github.com/EL-ZOOZ-XR1/roo7-liquid-player-android) �� [Download v1.2.0](https://github.com/EL-ZOOZ-XR1/roo7-liquid-player-android/releases/tag/v1.2.0) · source private |
 | **Roo7 Releases** | Web | Public download page and release notes | [Releases repository](https://github.com/EL-ZOOZ-XR1/roo7-liquid-player-releases) |
 
 ## 🧩 What I care about
